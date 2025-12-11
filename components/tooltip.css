@@ -1,0 +1,48 @@
+/* ==============================
+   TOOLTIP
+   ============================== */
+.c-tooltip {
+  position: relative;
+}
+
+.c-tooltip::after {
+  content: attr(data-tooltip);
+  position: absolute;
+  left: 50%;
+  bottom: 115%;
+  transform: translateX(-50%) translateY(5px);
+  padding: 0.35rem 0.7rem;
+  background-color: #020617;
+  border-radius: 999px;
+  border: 1px solid rgba(148, 163, 184, 0.6);
+  color: var(--color-text);
+  font-size: 0.75rem;
+  white-space: nowrap;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity var(--transition-normal),
+    transform var(--transition-normal);
+  box-shadow: var(--shadow-sm);
+}
+
+.c-tooltip::before {
+  content: "";
+  position: absolute;
+  left: 50%;
+  bottom: 108%;
+  transform: translateX(-50%) translateY(5px);
+  border-width: 6px;
+  border-style: solid;
+  border-color: #020617 transparent transparent transparent;
+  opacity: 0;
+  transition: opacity var(--transition-normal),
+    transform var(--transition-normal);
+}
+
+.c-tooltip:hover::after,
+.c-tooltip:hover::before,
+.c-tooltip:focus-visible::after,
+.c-tooltip:focus-visible::before {
+  opacity: 1;
+  transform: translateX(-50%) translateY(0);
+}

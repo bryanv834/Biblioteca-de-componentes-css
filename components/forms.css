@@ -1,0 +1,98 @@
+/* ==============================
+   FORMULARIOS
+   ============================== */
+.c-form {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-md);
+  margin-top: var(--space-md);
+}
+
+.c-form__group {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-xs);
+}
+
+.c-form__group--inline {
+  display: flex;
+  gap: var(--space-md);
+}
+
+.c-form__label {
+  font-size: 0.85rem;
+  color: var(--color-text-muted);
+}
+
+.c-form__input,
+.c-form__select {
+  width: 100%;
+  padding: 0.55rem 0.7rem;
+  border-radius: var(--radius-sm);
+  border: 1px solid rgba(148, 163, 184, 0.5);
+  background-color: rgba(15, 23, 42, 0.9);
+  color: var(--color-text);
+  outline: none;
+  transition: border-color var(--transition-normal), box-shadow var(--transition-normal),
+    background-color var(--transition-normal), transform var(--transition-fast);
+}
+
+.c-form__input::placeholder {
+  color: rgba(148, 163, 184, 0.7);
+}
+
+.c-form__input:focus-visible,
+.c-form__select:focus-visible {
+  border-color: var(--color-primary);
+  box-shadow: 0 0 0 2px rgba(37, 99, 235, 0.5);
+  transform: translateY(-1px);
+}
+
+/* Checkbox custom */
+.c-checkbox {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-xs);
+  cursor: pointer;
+  user-select: none;
+}
+
+.c-checkbox input {
+  display: none;
+}
+
+.c-checkbox__box {
+  width: 18px;
+  height: 18px;
+  border-radius: 0.4rem;
+  border: 1px solid rgba(148, 163, 184, 0.7);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  transition: background-color var(--transition-normal),
+    border-color var(--transition-normal), box-shadow var(--transition-fast);
+}
+
+.c-checkbox__box::after {
+  content: "✔";
+  font-size: 0.8rem;
+  transform: scale(0);
+  opacity: 0;
+  transition: transform var(--transition-fast), opacity var(--transition-fast);
+}
+
+.c-checkbox input:checked + .c-checkbox__box {
+  background: linear-gradient(135deg, var(--color-secondary), #22c55e);
+  border-color: transparent;
+  box-shadow: 0 0 0 2px rgba(16, 185, 129, 0.4);
+}
+
+.c-checkbox input:checked + .c-checkbox__box::after {
+  transform: scale(1);
+  opacity: 1;
+}
+
+.c-checkbox__label {
+  font-size: 0.9rem;
+}

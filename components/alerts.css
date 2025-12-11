@@ -1,0 +1,52 @@
+/* ==============================
+   ALERTAS Y BADGES
+   ============================== */
+.c-alert {
+  display: flex;
+  align-items: center;
+  gap: var(--space-sm);
+  padding: var(--space-sm) var(--space-md);
+  border-radius: var(--radius-md);
+  border: 1px solid transparent;
+  margin-top: var(--space-sm);
+  font-size: 0.9rem;
+}
+
+.c-alert--success {
+  background-color: rgba(34, 197, 94, 0.07);
+  border-color: rgba(34, 197, 94, 0.6);
+}
+
+.c-alert--warning {
+  background-color: rgba(250, 204, 21, 0.07);
+  border-color: rgba(250, 204, 21, 0.6);
+}
+
+.c-alert--error {
+  background-color: rgba(239, 68, 68, 0.07);
+  border-color: rgba(239, 68, 68, 0.6);
+}
+
+.c-alert__badge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0.15rem 0.6rem;
+  border-radius: 999px;
+  font-size: 0.75rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+}
+
+.c-alert--success .c-alert__badge {
+  background: linear-gradient(135deg, var(--color-success), #22c55e);
+}
+
+.c-alert--warning .c-alert__badge {
+  background: linear-gradient(135deg, var(--color-warning), #fbbf24);
+}
+
+.c-alert--error .c-alert__badge {
+  background: linear-gradient(135deg, var(--color-error), #f97373);
+}

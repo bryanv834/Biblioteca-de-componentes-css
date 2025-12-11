@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <title>PixelFlow UI - Panel</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="../styles/styles.css" />
+</head>
+<body>
+  <!-- NAVBAR -->
+  <header class="c-navbar">
+    <div class="c-navbar__logo">PixelFlow UI</div>
+
+    <input type="checkbox" id="navbar-toggle" class="c-navbar__checkbox" />
+    <label for="navbar-toggle" class="c-navbar__toggle" aria-label="Abrir menú">
+      ☰
+    </label>
+
+    <nav class="c-navbar__menu">
+      <a href="#home" class="c-navbar__link">Inicio</a>
+      <a href="#features" class="c-navbar__link">Características</a>
+      <a href="#plans" class="c-navbar__link">Planes</a>
+      <a href="#contact" class="c-navbar__link">Contacto</a>
+      <a href="#faq" class="c-navbar__link">FAQ</a>
+    </nav>
+  </header>
+
+  <main class="o-container">
+    <!-- HERO / HOME -->
+    <section id="home" class="c-section c-section--hero">
+      <div class="c-section__header">
+        <h1 class="c-section__title">Dashboard mi aplicación web</h1>
+        <p class="c-section__subtitle">
+          Página de ejemplo que utiliza todos los componentes de la biblioteca UI en un escenario real:
+          navegación, tarjetas de resumen, formularios, modal, alertas, tooltips y acordeón de preguntas frecuentes.
+        </p>
+      </div>
+
+      <div class="c-demo-row">
+        <div class="c-demo-row__preview">
+          <h3 class="c-demo-row__title">Resumen de hoy</h3>
+          <div class="c-card-grid">
+            <article class="c-card">
+              <h3 class="c-card__title">Nuevos usuarios</h3>
+              <p class="c-card__body">Hoy se han registrado 128 usuarios nuevos.</p>
+              <button class="c-btn c-btn--primary c-card__btn">Ver detalle</button>
+            </article>
+            <article class="c-card">
+              <h3 class="c-card__title">Ventas</h3>
+              <p class="c-card__body">Ingresos del día: $1.250,00 USD.</p>
+              <button class="c-btn c-btn--secondary c-card__btn">Descargar reporte</button>
+            </article>
+            <article class="c-card">
+              <h3 class="c-card__title">Soporte</h3>
+              <p class="c-card__body">3 tickets críticos abiertos.</p>
+              <button class="c-btn c-btn--outline c-card__btn">Revisar tickets</button>
+            </article>
+          </div>
+        </div>
+
+        <div class="c-demo-row__preview">
+          <h3 class="c-demo-row__title">Acciones rápidas</h3>
+          <p class="c-section__subtitle">
+            Usa estos botones para disparar acciones dentro del panel.
+          </p>
+          <div class="c-section__content">
+            <button class="c-btn c-btn--primary">Crear campaña</button>
+            <button class="c-btn c-btn--secondary">Invitar usuario</button>
+            <button class="c-btn c-btn--outline c-tooltip" data-tooltip="Acción deshabilitada temporalmente" disabled>
+              Exportar datos
+            </button>
+          </div>
+
+          <div style="margin-top: 1rem;">
+            <label for="modal-toggle" class="c-btn c-btn--primary">
+              Ver anuncio importante
+            </label>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- MODAL GLOBAL -->
+    <input type="checkbox" id="modal-toggle" class="c-modal__checkbox" />
+    <div class="c-modal">
+      <div class="c-modal__overlay"></div>
+      <div class="c-modal__content" role="dialog" aria-modal="true">
+        <h3 class="c-modal__title">Mantenimiento programado</h3>
+        <p class="c-modal__body">
+          La plataforma entrará en mantenimiento el sábado de 02:00 a 03:00 AM. 
+          Durante ese tiempo algunas funciones estarán limitadas.
+        </p>
+        <label for="modal-toggle" class="c-btn c-btn--secondary c-modal__close">
+          Entendido, cerrar
+        </label>
+      </div>
+    </div>
+
+    <!-- FEATURES -->
+    <section id="features" class="c-section">
+      <header class="c-section__header">
+        <h2 class="c-section__title">Características del panel</h2>
+        <p class="c-section__subtitle">
+          Ejemplo de sección de características usando tarjetas de contenido.
+        </p>
+      </header>
+
+      <div class="c-card-grid">
+        <article class="c-card">
+          <h3 class="c-card__title">Analíticas en tiempo real</h3>
+          <p class="c-card__body">
+            Visualiza el rendimiento de tu aplicación con métricas actualizadas.
+          </p>
+          <button class="c-btn c-btn--primary c-card__btn">Ver analíticas</button>
+        </article>
+        <article class="c-card">
+          <h3 class="c-card__title">Gestión de usuarios</h3>
+          <p class="c-card__body">
+            Administra roles, permisos y accesos de tus colaboradores.
+          </p>
+          <button class="c-btn c-btn--secondary c-card__btn">Administrar usuarios</button>
+        </article>
+        <article class="c-card">
+          <h3 class="c-card__title">Automatizaciones</h3>
+          <p class="c-card__body">
+            Crea flujos automáticos para ahorrar tiempo y reducir errores.
+          </p>
+          <button class="c-btn c-btn--outline c-card__btn">Configurar flujos</button>
+        </article>
+      </div>
+    </section>
+
+    <!-- PLANS -->
+    <section id="plans" class="c-section">
+      <header class="c-section__header">
+        <h2 class="c-section__title">Planes disponibles</h2>
+        <p class="c-section__subtitle">
+          Ejemplo de sección de precios utilizando las mismas tarjetas y botones.
+        </p>
+      </header>
+
+      <div class="c-card-grid">
+        <article class="c-card">
+          <h3 class="c-card__title">Plan Básico</h3>
+          <p class="c-card__body">
+            Ideal para proyectos personales o pequeños negocios.
+          </p>
+          <p class="c-card__body"><strong>$9 / mes</strong></p>
+          <button class="c-btn c-btn--outline c-card__btn">Elegir Básico</button>
+        </article>
+
+        <article class="c-card">
+          <h3 class="c-card__title">Plan Profesional</h3>
+          <p class="c-card__body">
+            Perfecto para equipos que necesitan colaboración y reportes.
+          </p>
+          <p class="c-card__body"><strong>$29 / mes</strong></p>
+          <button class="c-btn c-btn--primary c-card__btn">Elegir Profesional</button>
+        </article>
+
+        <article class="c-card">
+          <h3 class="c-card__title">Plan Empresa</h3>
+          <p class="c-card__body">
+            Soporte dedicado, SLA y características avanzadas.
+          </p>
+          <p class="c-card__body"><strong>Contactar ventas</strong></p>
+          <button class="c-btn c-btn--secondary c-card__btn">Hablar con ventas</button>
+        </article>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="c-section">
+      <header class="c-section__header">
+        <h2 class="c-section__title">Contacto</h2>
+        <p class="c-section__subtitle">
+          Ejemplo de un formulario real para que un usuario solicite soporte o haga una consulta.
+        </p>
+      </header>
+
+      <div class="c-demo-row">
+        <div class="c-demo-row__preview">
+          <h3 class="c-demo-row__title">Envíanos un mensaje</h3>
+          <form class="c-form">
+            <div class="c-form__group">
+              <label for="contact-name" class="c-form__label">Nombre completo</label>
+              <input id="contact-name" type="text" class="c-form__input" placeholder="Ingresa tu nombre" />
+            </div>
+
+            <div class="c-form__group">
+              <label for="contact-email" class="c-form__label">
+                Correo electrónico
+                <span class="c-btn c-btn--outline c-tooltip"
+                      data-tooltip="Usaremos este correo para responderte"
+                      style="padding:0.1rem 0.5rem; font-size:0.7rem; margin-left:0.3rem;">
+                  ?
+                </span>
+              </label>
+              <input id="contact-email" type="email" class="c-form__input" placeholder="correo@ejemplo.com" />
+            </div>
+
+            <div class="c-form__group c-form__group--inline">
+              <div>
+                <label for="contact-topic" class="c-form__label">Motivo</label>
+                <select id="contact-topic" class="c-form__select">
+                  <option>Soporte técnico</option>
+                  <option>Consulta comercial</option>
+                  <option>Otro</option>
+                </select>
+              </div>
+
+              <div>
+                <span class="c-form__label">Suscripción</span>
+                <label class="c-checkbox">
+                  <input type="checkbox" />
+                  <span class="c-checkbox__box"></span>
+                  <span class="c-checkbox__label">Quiero recibir novedades</span>
+                </label>
+              </div>
+            </div>
+
+            <div class="c-form__group">
+              <label for="contact-message" class="c-form__label">Mensaje</label>
+              <textarea id="contact-message" class="c-form__input" rows="3" placeholder="Escribe tu mensaje aquí"></textarea>
+            </div>
+
+            <button type="submit" class="c-btn c-btn--primary">Enviar mensaje</button>
+          </form>
+
+          <div style="margin-top: 1rem;">
+            <div class="c-alert c-alert--success">
+              <span class="c-alert__badge">Éxito</span>
+              Tu mensaje se ha enviado correctamente.
+            </div>
+            <div class="c-alert c-alert--warning">
+              <span class="c-alert__badge">Aviso</span>
+              Recuerda revisar tu bandeja de spam si no ves nuestra respuesta.
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section id="faq" class="c-section">
+      <header class="c-section__header">
+        <h2 class="c-section__title">Preguntas frecuentes</h2>
+      </header>
+
+      <div class="c-accordion">
+        <details class="c-accordion__item" open>
+          <summary class="c-accordion__header">¿Puedo usar estos componentes en cualquier proyecto?</summary>
+          <p class="c-accordion__body">
+            Sí, solo debes importar el archivo <code>styles.css</code> y copiar el HTML de los componentes que necesites.
+          </p>
+        </details>
+
+        <details class="c-accordion__item">
+          <summary class="c-accordion__header">¿Necesito JavaScript?</summary>
+          <p class="c-accordion__body">
+            La mayoría de los componentes de esta demo (modal, acordeón, tooltip básico) funcionan solo con HTML y CSS.
+          </p>
+        </details>
+
+        <details class="c-accordion__item">
+          <summary class="c-accordion__header">¿Es responsive?</summary>
+          <p class="c-accordion__body">
+            Sí, se utilizan flexbox, grid y media queries para que el diseño se adapte a diferentes tamaños de pantalla.
+          </p>
+        </details>
+      </div>
+    </section>
+
+    <footer class="c-footer">
+      <p>PixelFlow UI · Biblioteca de componentes CSS · Demo de panel realista</p>
+    </footer>
+  </main>
+</body>
+</html>

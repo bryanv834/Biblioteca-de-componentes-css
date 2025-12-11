@@ -1,0 +1,47 @@
+/* ==============================
+   ACORDEÓN
+   ============================== */
+.c-accordion {
+  margin-top: var(--space-md);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-sm);
+}
+
+.c-accordion__item {
+  border-radius: var(--radius-md);
+  border: 1px solid rgba(148, 163, 184, 0.4);
+  background-color: rgba(15, 23, 42, 0.7);
+  padding: var(--space-sm) var(--space-md);
+}
+
+.c-accordion__header {
+  list-style: none;
+  cursor: pointer;
+  font-weight: 500;
+  position: relative;
+}
+
+.c-accordion__header::-webkit-details-marker {
+  display: none;
+}
+
+.c-accordion__header::after {
+  content: "+";
+  position: absolute;
+  right: 0;
+  top: 0;
+  font-weight: 700;
+  transition: transform var(--transition-fast);
+}
+
+.c-accordion__item[open] .c-accordion__header::after {
+  content: "–";
+  transform: rotate(180deg);
+}
+
+.c-accordion__body {
+  margin-top: var(--space-xs);
+  color: var(--color-text-muted);
+  font-size: 0.9rem;
+}

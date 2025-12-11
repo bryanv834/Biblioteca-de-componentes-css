@@ -1,0 +1,63 @@
+/* ==============================
+   BOTONES
+   ============================== */
+.c-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0.55rem 1.2rem;
+  border-radius: 999px;
+  border: 1px solid transparent;
+  font-size: 0.95rem;
+  cursor: pointer;
+  font-weight: 500;
+  letter-spacing: 0.02em;
+  background: transparent;
+  color: var(--color-text);
+  transition: background-color var(--transition-normal),
+    color var(--transition-normal), transform var(--transition-fast),
+    box-shadow var(--transition-fast);
+}
+
+.c-btn--primary {
+  background: linear-gradient(135deg, var(--color-primary), #38bdf8);
+  box-shadow: 0 10px 25px rgba(37, 99, 235, 0.45);
+}
+
+.c-btn--primary:hover:not(:disabled),
+.c-btn--primary:focus-visible:not(:disabled) {
+  background: linear-gradient(135deg, var(--color-primary-hover), #0ea5e9);
+  transform: translateY(-1px) scale(1.01);
+  box-shadow: 0 14px 30px rgba(37, 99, 235, 0.6);
+  outline: none;
+}
+
+.c-btn--secondary {
+  background: linear-gradient(135deg, var(--color-secondary), #22c55e);
+  box-shadow: 0 10px 25px rgba(16, 185, 129, 0.4);
+}
+
+.c-btn--secondary:hover:not(:disabled),
+.c-btn--secondary:focus-visible:not(:disabled) {
+  background: linear-gradient(135deg, var(--color-secondary-hover), #16a34a);
+  transform: translateY(-1px) scale(1.01);
+  outline: none;
+}
+
+.c-btn--outline {
+  border-color: var(--color-outline);
+  color: var(--color-text-muted);
+}
+
+.c-btn--outline:hover:not(:disabled),
+.c-btn--outline:focus-visible:not(:disabled) {
+  background-color: rgba(148, 163, 184, 0.1);
+  color: var(--color-text);
+  outline: none;
+}
+
+.c-btn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+  box-shadow: none;
+}

@@ -1,0 +1,61 @@
+/* ==============================
+   MODAL (solo CSS)
+   ============================== */
+.c-modal__checkbox {
+  display: none;
+}
+
+.c-modal {
+  position: fixed;
+  inset: 0;
+  display: none;
+  align-items: center;
+  justify-content: center;
+  z-index: 40;
+}
+
+.c-modal__overlay {
+  position: absolute;
+  inset: 0;
+  background-color: rgba(15, 23, 42, 0.75);
+}
+
+.c-modal__content {
+  position: relative;
+  background-color: #020617;
+  border-radius: var(--radius-lg);
+  padding: var(--space-lg);
+  max-width: 400px;
+  margin: 0 var(--space-md);
+  border: 1px solid rgba(148, 163, 184, 0.35);
+  box-shadow: var(--shadow-soft);
+  animation: modal-in 220ms ease-out;
+}
+
+.c-modal__title {
+  margin-top: 0;
+}
+
+.c-modal__body {
+  margin-bottom: var(--space-md);
+  color: var(--color-text-muted);
+}
+
+.c-modal__checkbox:checked ~ .c-modal {
+  display: flex;
+}
+
+.c-modal__close {
+  margin-top: var(--space-xs);
+}
+
+@keyframes modal-in {
+  from {
+    opacity: 0;
+    transform: translateY(12px) scale(0.96);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
